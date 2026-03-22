@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An accessible travel photography blog showcasing scenic images and print purchase options."
+    />
+    <title>The Wandering Photographer | Travel Photography Blog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div>
+          <p class="site-kicker">Travel photography blog</p>
+          <h1>The Wandering Photographer</h1>
+          <p class="site-intro">
+            Scenic moments from family trips, with high-quality print purchases available.
+          </p>
+        </div>
+
+        <a class="cart-link" href="checkout.html" aria-label="Go to checkout">
+          <span aria-hidden="true">🛒</span>
+          <span>Checkout</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <div class="container">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="#gallery">Blog</a></li>
+            <li><a href="#about">About me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="intro-panel" aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Featured photographs</h2>
+        <p>
+          Browse the latest travel photographs below. Each image includes a description and a button for adding a print to your basket.
+        </p>
+      </section>
+
+      <section id="gallery" aria-label="Travel photo gallery">
+        <ul class="photo-grid">
+          <li>
+            <article class="photo-card">
+              <figure>
+                <img
+                  src="assets/photo1.png"
+                  alt="A pale rocky coastline beside a calm blue sea at sunset, photographed during a family trip to Greenland."
+                />
+                <figcaption>
+                  This was from a fabulous trip to the coast of Greenland with my family. The water was lovely, but very cold!
+                </figcaption>
+              </figure>
+              <button type="button" class="basket-button" aria-label="Add Greenland coast photograph print to basket">
+                Add to basket
+              </button>
+            </article>
+          </li>
+
+          <li>
+            <article class="photo-card">
+              <figure>
+                <img
+                  src="assets/photo2.png"
+                  alt="An upward view of the Golden Gate Bridge against a bright blue sky."
+                />
+                <figcaption>
+                  A picture of the Golden Gate Bridge. New York! New York!
+                </figcaption>
+              </figure>
+              <button type="button" class="basket-button" aria-label="Add Golden Gate Bridge photograph print to basket">
+                Add to basket
+              </button>
+            </article>
+          </li>
+
+          <li>
+            <article class="photo-card">
+              <figure>
+                <img
+                  src="assets/photo3.png"
+                  alt="A wide river valley between mountains, where a glacier used to be, photographed in Greenland."
+                />
+                <figcaption>
+                  Another great photo from Greenland. It's a river valley where a glacier used to be.
+                </figcaption>
+              </figure>
+              <button type="button" class="basket-button" aria-label="Add Greenland river valley photograph print to basket">
+                Add to basket
+              </button>
+            </article>
+          </li>
+
+          <li>
+            <article class="photo-card">
+              <figure>
+                <img
+                  src="assets/photo4.png"
+                  alt="A tall waterfall pouring into a pool surrounded by green moss and cliffs."
+                />
+                <figcaption>
+                  The waterfall made such a lovely sound. I could have fallen asleep!
+                </figcaption>
+              </figure>
+              <button type="button" class="basket-button" aria-label="Add waterfall photograph print to basket">
+                Add to basket
+              </button>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="about" class="about-panel" aria-labelledby="about-heading">
+        <h2 id="about-heading">About this page</h2>
+        <p>
+          This version of the page uses semantic HTML, stronger colour contrast, keyboard-focus styles, descriptive alternative text,
+          and clear labels for interactive elements.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Copyright The Wandering Photographer 2018.</p>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#gallery">Blog</a></li>
+            <li><a href="#about">About me</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

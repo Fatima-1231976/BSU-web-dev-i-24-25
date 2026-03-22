@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #2e2e35;
+}
+
+.page-container {
+    width: 60%;
+    margin: 20px auto;
+    background-color: #f2f2f2;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #d9d9d9;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0 0 20px 0;
+}
+
+nav a {
+    color: blue;
+    text-decoration: underline;
+    margin-right: 10px;
+}
+
+article {
+    padding: 0 10px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.6rem;
+    margin-top: 30px;
+}
+
+.description {
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+ul,
+ol {
+    padding-left: 40px;
+}
+
+.note {
+    background-color: #d9d9d9;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.note p {
+    margin: 0;
+}
+
+footer {
+    background-color: #d9d9d9;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
